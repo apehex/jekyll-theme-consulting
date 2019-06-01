@@ -1,44 +1,18 @@
+///
+/// Editorial by HTML5 UP
+/// html5up.net | @ajlkn
+/// Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+///
+
 /* Footer */
 
-#footer {
-    position: relative;
-    color: _palette(fg);
-    text-shadow: 0 0 0.5px rgba(255, 255, 255, 0.25);
-    text-align: center;
-    margin: 4.5em 0 0 0;
+	#footer {
+		.copyright {
+			color: _palette(fg-light);
+			font-size: 0.9em;
 
-    &:after {
-        content: '';
-        display: block;
-        position: absolute;
-        top: -4.5em;
-        left: 50%;
-        height: 4.5em;
-        border-left: solid 1px _palette(accent);
-    }
-
-    a {
-        color: _palette(accent-light);
-        text-shadow: 0 0 0.5px _palette(accent-light);
-        border-bottom-color: _palette(accent-light);
-
-        &:hover {
-            color: _palette(accent);
-            text-shadow: 0 0 0.5px _palette(accent);
-            border-bottom-color: _palette(accent);
-        }
-    }
-
-    .icons {
-        padding: 0.75em 2em 0.75em 2em;
-        border-radius: 3em;
-        border: solid 1px _palette(accent);
-        display: inline-block;
-        margin: 0 0 3em 0;
-    }
-
-    .copyright {
-        margin: 0 0 9em 0;
-        font-size: 0.8em;
-    }
-}
+			a {
+				color: inherit;
+			}
+		}
+	}
