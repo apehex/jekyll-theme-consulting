@@ -3,7 +3,7 @@
 
 Gem::Specification.new do |spec|
   spec.name          = "jekyll-theme-consulting"
-  spec.version       = "0.1.15"
+  spec.version       = "0.1.16"
   spec.authors       = ["apehex"]
   spec.email         = ["17317183+apehex@users.noreply.github.com"]
 
